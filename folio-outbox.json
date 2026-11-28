@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261128T194745",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *DOT* -5,1 % sur 24 h (≥ 5 %)\n   -1,41 € · Polkadot\n\nPortefeuille : +0,8 % (58,70 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-11-28T17:48:31.128Z",
+  "messages": [],
+  "last_run": "2026-11-28T19:48:03.359Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-11-28T15:51:18.510Z",
