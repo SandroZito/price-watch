@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261128T231106",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n*Extrêmes 52 semaines*\n🟢 *AAPL* à son plus haut 52 semaines — 327,23 € (ext. 329,32 €, à +0,6 %)\n\nPortefeuille : +0,8 % (60,80 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-11-28T21:55:25.075Z",
+  "messages": [],
+  "last_run": "2026-11-28T23:11:50.177Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-11-28T21:54:42.710Z",
