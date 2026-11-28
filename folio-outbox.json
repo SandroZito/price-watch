@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261128T201926",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *PEPE* -5,1 % sur 24 h (≥ 5 %)\n   -0,15 € · Pepe\n\nPortefeuille : +0,8 % (59,21 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-11-28T19:48:03.359Z",
+  "messages": [],
+  "last_run": "2026-11-28T20:19:39.630Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-11-28T15:51:18.510Z",
