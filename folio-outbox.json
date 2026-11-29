@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261129T093943",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n*Extrêmes 52 semaines*\n🔴 *DOT* à son plus bas 52 semaines — 0,57 € (ext. 0,57 €, à +0,9 %)\n\nPortefeuille : +0,8 % (61,08 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-11-29T04:03:14.931Z",
   "chat_id": "9261328582",
   "meta": {
