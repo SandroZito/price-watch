@@ -108,12 +108,15 @@ def compact_record(record: dict, now: datetime) -> None:
             else:
                 bucket["min"] = min(bucket["min"], price)
                 bucket["max"] = max(bucket["max"], price)
-                bucket["sum"] += price
+                # Les anciens buckets enregistrés avant la conservation de `sum`
+                # n'ont que avg/n : on reconstruit l'accumulateur au lieu d'un KeyError.
+                bucket["sum"] = bucket.get("sum", bucket.get("avg", 0) * bucket.get("n", 0)) + price
                 bucket["n"] += 1
         for bucket in daily:
             if bucket.get("n"):
+                bucket["sum"] = bucket.get("sum", bucket["avg"] * bucket["n"])
                 bucket["avg"] = round(bucket["sum"] / bucket["n"], 2)
-            bucket.pop("sum", None)
+            # `sum` est conservé : il sert d'accumulateur lors des prochains passages.
         record["daily"] = sorted(daily, key=lambda d: d["d"])[-SERIES_DAYS:]
     record["points"] = keep[-MAX_POINTS:]
     prices = [p["price"] for p in record["points"] if p.get("price") is not None]
@@ -650,10 +653,9 @@ def check_once() -> int:
             log(f"{pid}: {money(price)}")
         except Exception as e:  # noqa: BLE001 - un site ne doit pas bloquer les autres
             err = f"{type(e).__name__}: {str(e)[:120]}"
-            last_error = record["points"][-1].get("error") if record["points"] else None
-            if err != last_error:
-                events.append(f"❌ {name} : lecture impossible ({err}) — {url}")
-                alerts += 1
+            # Les sites bloqués (403/Cloudflare) sont connus : on ne pollue pas
+            # Telegram avec un ❌ par produit. L'info reste dans le rapport
+            # quotidien ("indisponible") et dans les logs.
             record["points"].append({"t": stamp, "price": None, "error": err})
             record["points"] = record["points"][-MAX_POINTS:]
             digest_rows.append(f"• {name} : indisponible ({err[:60]})")
