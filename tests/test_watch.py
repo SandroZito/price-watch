@@ -25,6 +25,22 @@ class CompactRecordTest(unittest.TestCase):
         self.assertEqual(bucket["avg"], 10.0)
 
 
+    def test_bucket_with_sum_but_no_avg_is_safe(self):
+        now = datetime.now(timezone.utc)
+        old = (now - timedelta(days=10)).date().isoformat()
+        record = {
+            "points": [
+                {"t": (now - timedelta(days=10)).isoformat(), "price": 10.0},
+                {"t": now.isoformat(), "price": 12.0},
+            ],
+            "daily": [{"d": old, "min": 10.0, "max": 10.0, "n": 1, "sum": 10.0}],
+        }
+        watch.compact_record(record, now)
+        bucket = next(d for d in record["daily"] if d["d"] == old)
+        self.assertEqual(bucket["n"], 2)
+        self.assertEqual(bucket["avg"], 10.0)
+
+
 class ErrorNoiseTest(unittest.TestCase):
     def test_failed_product_does_not_send_individual_error(self):
         cfg = {

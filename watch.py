@@ -114,7 +114,8 @@ def compact_record(record: dict, now: datetime) -> None:
                 bucket["n"] += 1
         for bucket in daily:
             if bucket.get("n"):
-                bucket["sum"] = bucket.get("sum", bucket["avg"] * bucket["n"])
+                if "sum" not in bucket:
+                    bucket["sum"] = bucket.get("avg", 0) * bucket["n"]
                 bucket["avg"] = round(bucket["sum"] / bucket["n"], 2)
             # `sum` est conservé : il sert d'accumulateur lors des prochains passages.
         record["daily"] = sorted(daily, key=lambda d: d["d"])[-SERIES_DAYS:]
