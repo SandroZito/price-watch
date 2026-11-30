@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "weekly-2026-11-30",
-      "kind": "weekly",
-      "text": "📊 *Folio — récapitulatif hebdomadaire* — semaine 2026-W49\n\nValeur 7 745,39 € · rendement total -368,80 € (-4,5 %)\n\n*Où vous en êtes*\n• Votre capital investi s'élève à 8 184,13 € et vaut aujourd'hui 7 745,39 €. Ramené à l'ensemble, votre rendement total est de -4,5 % (-368,80 €), dividendes inclus à hauteur de 69,94 €. La plus-value latente pure représente -392,03 €, soit -4,8 % du coût de revient.\n• Votre allocation se décompose ainsi : ETF 62,0 %, actions 20,5 %, crypto 17,5 %. Votre première ligne, Amundi Core Stoxx Europe 600 -UCITS ETF Acc- Capitalisation (LYP6), pèse 9,7 % du portefeuille, devant DBXD (8,2 %) et WGRU (6,0 %). C'est une concentration que j'aurais tendance à surveiller de près : au-delà de 8-10 % sur un seul titre, un retournement de cette ligne pèse mécaniquement sur l'ensemble.\n\n*Ce qui me préoccupe*\n• J'observe 21 lignes en perte de plus de 10 %, notamment BTC (-24,3 %), ETH (-26,1 %), SOL (-50,9 %). Ce n'est pas en soi une mauvaise nouvelle — la volatilité fait partie du jeu — mais cela mérite une question simple : avez-vous encore confiance dans la thèse initiale, ou ces positions sont-elles devenues des « laissées-pour-compte » ?\n• Votre poche crypto représente 17,5 %. C'est un niveau que je considère comme élevé pour un portefeuille qui doit aussi vous protéger. Je ne vous demande pas de la soldée, mais je la plafonnerais autour de 10 % et je saisirais un rebond pour alléger les lignes les plus spéculatives.\n• Sur trente jours, USDC a été votre meilleur contributeur (+1,9 %) tandis que DOT a été le plus pénalisé (-31,0 %). Cette dispersion est normale, mais elle rappelle que votre résultat dépend encore fortement de quelques valeurs.\n\n*Ce qui me rassure*\n• Vous avez encaissé 69,94 € de dividendes et réalisé -46,71 €. Même si cela paraît modeste, ces flux sont une vraie source de rendement qui ne dépend pas de la hausse des cours — je les considère comme un socle à développer plutôt qu'un détail.\n• Vous comptez 7 lignes en hausse sur trente jours. Votre sélection n'est donc pas que du « rattrapage » : elle contient de vraies positions gagnantes qu'il faut savoir laisser courir.\n• Le fait d'avoir 3 enveloppes distinctes est également un atout : cela vous donne de la souplesse pour arbitrer sans tout bouleverser d'un seul coup.\n\n*Recommandations*\n1. Alléger LYP6 autour de 9,7 %\n2. Créer une poche obligataire (AGGH)\n3. Encadrer la poche crypto\n4. Nettoyer les petites lignes en perte\n5. Simplifier le cœur de portefeuille (VWCE)\n\n*Actualité Belgique / monde*\n• Bourse en direct, Cours actions et dérivés - Boursorama\n• Comment Jan Jambon veut-il stimuler l’investissement en Bourse des Belges ? - Le Soir\n• Taxe sur les plus-values : \"Le gouvernement a pris un risque important\" - La Libre.be\n• Taxe sur le patrimoine: des experts auditionnés à la Chambre - L'Echo\n\n⚠️ Contenu généré automatiquement, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-11-30T04:20:26.129Z",
+  "messages": [],
+  "last_run": "2026-11-30T07:27:26.680Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-11-30T04:20:05.956Z",
@@ -21,6 +15,6 @@
       }
     },
     "fuelCheckedAt": "2026-11-30T04:20:25.370Z",
-    "newsWeek": "2026-W48"
+    "newsWeek": "2026-W49"
   }
 }
