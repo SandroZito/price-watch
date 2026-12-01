@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261201T151115",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n🟢 📈 *PLTR* +5,2 % sur 24 h (≥ 5 %)\n   4,89 € · Palantir\n\nPortefeuille : +0,9 % (66,57 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-01T10:29:54.181Z",
+  "messages": [],
+  "last_run": "2026-12-01T15:11:31.273Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-01T10:29:37.544Z",
