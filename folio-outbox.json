@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261202T091337",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🟢 📈 *PLTR* +7,2 % sur 24 h (≥ 5 %)\n   6,84 € · Palantir\n🟢 📈 *MBLY* +6,8 % sur 24 h (≥ 5 %)\n   0,70 € · Mobileye\n\n*Extrêmes 52 semaines*\n🟢 *2B78* à son plus haut 52 semaines — 10,39 € (ext. 10,47 €, à +0,8 %)\n\nPortefeuille : +0,0 % (0,46 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-02T06:05:52.053Z",
   "chat_id": "9261328582",
   "meta": {
