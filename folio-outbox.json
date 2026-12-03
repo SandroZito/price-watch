@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261203T071858",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *SOL* -5,2 % sur 24 h (≥ 5 %)\n   -6,88 € · Solana\n\nPortefeuille : -0,1 % (-6,15 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-03T00:19:13.788Z",
   "chat_id": "9261328582",
   "meta": {
