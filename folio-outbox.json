@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261203T121058",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *SOL* -11,5 % sur 24 h (≥ 10 %)\n   -15,08 € · Solana\n\n*Extrêmes 52 semaines*\n🔴 *XRP* à son plus bas 52 semaines — 0,79 € (ext. 0,79 €, à +0,5 %)\n\nPortefeuille : -1,3 % (-100,98 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-03T10:46:39.117Z",
   "chat_id": "9261328582",
   "meta": {
