@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261203T121358",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *BNB* -10,1 % sur 24 h (≥ 10 %)\n   -8,78 € · BNB\n\n*Extrêmes 52 semaines*\n🔴 *BNB* à son plus bas 52 semaines — 463,31 € (ext. 459,46 €, à +0,8 %)\n\nPortefeuille : -1,3 % (-101,93 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-03T12:11:13.665Z",
   "chat_id": "9261328582",
   "meta": {
