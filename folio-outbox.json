@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261203T180912",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n🟢 📈 *MBLY* +5,6 % sur 24 h (≥ 5 %)\n   0,61 € · Mobileye\n\nPortefeuille : -0,4 % (-31,28 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-03T17:08:03.965Z",
+  "messages": [],
+  "last_run": "2026-12-03T18:09:28.576Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-03T12:19:58.470Z",
