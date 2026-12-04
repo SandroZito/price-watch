@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261204T070355",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n*Extrêmes 52 semaines*\n🔴 *BTC* à son plus bas 52 semaines — 47 344,62 € (ext. 46 877,64 €, à +1,0 %)\n\nPortefeuille : -0,0 % (-1,24 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-04T05:57:56.963Z",
   "chat_id": "9261328582",
   "meta": {
