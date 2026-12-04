@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261204T055742",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *AAVE* -5,1 % sur 24 h (≥ 5 %)\n   -4,31 € · AAVE\n\nPortefeuille : -0,1 % (-4,07 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-04T04:16:10.242Z",
+  "messages": [],
+  "last_run": "2026-12-04T05:57:56.963Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-04T00:21:55.181Z",
@@ -20,7 +14,7 @@
         "date": "2026-12-04"
       }
     },
-    "fuelCheckedAt": "2026-12-03T23:01:09.675Z",
+    "fuelCheckedAt": "2026-12-04T05:57:56.117Z",
     "newsWeek": "2026-W49"
   }
 }
