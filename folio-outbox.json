@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261204T150415",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *CLS* -10,1 % sur 24 h (≥ 10 %)\n   -1,12 € · Celestica\n\nPortefeuille : -0,9 % (-70,32 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-04T14:46:09.876Z",
+  "messages": [],
+  "last_run": "2026-12-04T15:04:29.803Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-04T12:21:55.935Z",
