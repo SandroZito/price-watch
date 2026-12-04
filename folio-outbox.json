@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261204T134555",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n*Extrêmes 52 semaines*\n🟢 *LYP6* à son plus haut 52 semaines — 326,10 € (ext. 329,35 €, à +1,0 %)\n\nPortefeuille : -0,6 % (-50,74 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-04T12:22:10.006Z",
+  "messages": [],
+  "last_run": "2026-12-04T13:46:11.515Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-04T12:21:55.935Z",
