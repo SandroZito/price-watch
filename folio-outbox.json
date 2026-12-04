@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261204T075558",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *BTC* -5,0 % sur 24 h (≥ 5 %)\n   -13,02 € · Bitcoin\n\nPortefeuille : -0,2 % (-12,08 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-04T07:55:10.347Z",
   "chat_id": "9261328582",
   "meta": {
