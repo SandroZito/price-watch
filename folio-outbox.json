@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261205T230353",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *BTC* -5,5 % sur 24 h (≥ 5 %)\n   -12,15 € · Bitcoin\n\n*Extrêmes 52 semaines*\n🟢 *2B78* à son plus haut 52 semaines — 10,68 € (ext. 10,70 €, à +0,1 %)\n🟢 *540J* à son plus haut 52 semaines — 15,15 € (ext. 15,25 €, à +0,7 %)\n\nPortefeuille : -1,0 % (-79,64 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-05T19:56:55.317Z",
   "chat_id": "9261328582",
   "meta": {
