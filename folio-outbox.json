@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261205T122733",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *ETH* -5,5 % sur 24 h (≥ 5 %)\n   -12,79 € · Ethereum\n\n*Extrêmes 52 semaines*\n🔴 *BTC* à son plus bas 52 semaines — 39 044,15 € (ext. 38 750,00 €, à +0,8 %)\n🔴 *ETH* à son plus bas 52 semaines — 1 234,65 € (ext. 1 222,67 €, à +1,0 %)\n\nPortefeuille : -1,1 % (-82,58 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-05T12:10:12.163Z",
+  "messages": [],
+  "last_run": "2026-12-05T12:27:47.735Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-05T07:05:16.522Z",
