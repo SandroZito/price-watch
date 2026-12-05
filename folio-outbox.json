@@ -1,9 +1,15 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261205T131117",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *ETH* -10,3 % sur 24 h (≥ 10 %)\n   -24,05 € · Ethereum\n🔴 📉 *BNB* -5,9 % sur 24 h (≥ 5 %)\n   -3,99 € · BNB\n\nPortefeuille : -1,4 % (-109,21 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-05T12:53:59.779Z",
   "chat_id": "9261328582",
   "meta": {
-    "heartbeatAt": "2026-12-05T07:05:16.522Z",
+    "heartbeatAt": "2026-12-05T13:11:17.357Z",
     "fuel": {
       "e10": {
         "price": 1.825,
