@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261206T124736",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n🟢 📈 *XRP* +5,3 % sur 24 h (≥ 5 %)\n   2,48 € · XRP\n\nPortefeuille : +0,2 % (17,90 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-06T12:27:09.601Z",
+  "messages": [],
+  "last_run": "2026-12-06T12:47:50.366Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-06T07:57:09.119Z",
