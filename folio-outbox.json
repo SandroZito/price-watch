@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261207T144621",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n*Extrêmes 52 semaines*\n🟢 *WM* à son plus haut 52 semaines — 229,46 € (ext. 231,39 €, à +0,8 %)\n\nPortefeuille : -0,8 % (-59,35 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-07T14:43:31.452Z",
   "chat_id": "9261328582",
   "meta": {
