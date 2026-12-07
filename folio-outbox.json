@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261207T231011",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n*Extrêmes 52 semaines*\n🔴 *MBLY* à son plus bas 52 semaines — 3,89 € (ext. 3,88 €, à +0,2 %)\n\nPortefeuille : -0,9 % (-66,75 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-07T20:49:26.362Z",
   "chat_id": "9261328582",
   "meta": {
