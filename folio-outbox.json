@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261207T083258",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🟢 📈 *ETH* +5,0 % sur 24 h (≥ 5 %)\n   11,85 € · Ethereum\n\nPortefeuille : -0,2 % (-14,26 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-07T08:24:07.219Z",
   "chat_id": "9261328582",
   "meta": {
