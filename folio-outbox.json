@@ -1,17 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "weekly-2026-12-07",
-      "kind": "weekly",
-      "text": "📊 *Folio — récapitulatif hebdomadaire* — semaine 2026-W50\n\nValeur 8 230,07 € · rendement total -266,10 € (-3,1 %)\n\n*Où vous en êtes*\n• Votre capital investi s'élève à 8 593,48 € et vaut aujourd'hui 8 230,07 €. Ramené à l'ensemble, votre rendement total est de -3,1 % (-266,10 €), dividendes inclus à hauteur de 97,30 €. La plus-value latente pure représente 179,60 €, soit +2,2 % du coût de revient.\n• Votre allocation se décompose ainsi : ETF 59,8 %, actions 19,8 %, crypto 15,2 %. Votre première ligne, Amundi Core Stoxx Europe 600 -UCITS ETF Acc- Capitalisation (LYP6), pèse 9,3 % du portefeuille, devant DBXD (7,8 %) et AMEM (5,8 %). C'est une concentration que j'aurais tendance à surveiller de près : au-delà de 8-10 % sur un seul titre, un retournement de cette ligne pèse mécaniquement sur l'ensemble.\n\n*Ce qui me préoccupe*\n• J'observe 13 lignes en perte de plus de 10 %, notamment BTC (-32,5 %), ETH (-31,7 %), SOL (-53,8 %). Ce n'est pas en soi une mauvaise nouvelle — la volatilité fait partie du jeu — mais cela mérite une question simple : avez-vous encore confiance dans la thèse initiale, ou ces positions sont-elles devenues des « laissées-pour-compte » ?\n• Votre poche crypto représente 15,2 %. C'est un niveau que je considère comme élevé pour un portefeuille qui doit aussi vous protéger. Je ne vous demande pas de la soldée, mais je la plafonnerais autour de 10 % et je saisirais un rebond pour alléger les lignes les plus spéculatives.\n• Sur trente jours, WM a été votre meilleur contributeur (+7,0 %) tandis que AAVE a été le plus pénalisé (-31,4 %). Cette dispersion est normale, mais elle rappelle que votre résultat dépend encore fortement de quelques valeurs.\n\n*Ce qui me rassure*\n• Vous avez encaissé 97,30 € de dividendes et réalisé -543,00 €. Même si cela paraît modeste, ces flux sont une vraie source de rendement qui ne dépend pas de la hausse des cours — je les considère comme un socle à développer plutôt qu'un détail.\n• Vous comptez 16 lignes en hausse sur trente jours. Votre sélection n'est donc pas que du « rattrapage » : elle contient de vraies positions gagnantes qu'il faut savoir laisser courir.\n• Le fait d'avoir 4 enveloppes distinctes est également un atout : cela vous donne de la souplesse pour arbitrer sans tout bouleverser d'un seul coup.\n\n*Recommandations*\n1. Alléger LYP6 autour de 9,3 %\n2. Créer une poche obligataire (AGGH)\n3. Encadrer la poche crypto\n4. Nettoyer les petites lignes en perte\n5. Simplifier le cœur de portefeuille (VWCE)\n\n⚠️ Contenu généré automatiquement, pas un conseil en investissement."
-    },
-    {
-      "id": "live-20261207T082349",
-      "kind": "live",
-      "text": "🚨 *Folio — alerte en direct*\n\n*Extrêmes 52 semaines*\n🟢 *540J* à son plus haut 52 semaines — 15,15 € (ext. 15,25 €, à +0,6 %)\n\nPortefeuille : -0,3 % (-20,79 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-07T02:39:48.176Z",
+  "messages": [],
+  "last_run": "2026-12-07T08:24:07.219Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-07T02:39:33.612Z",
@@ -26,6 +15,6 @@
       }
     },
     "fuelCheckedAt": "2026-12-07T02:39:47.349Z",
-    "newsWeek": "2026-W49"
+    "newsWeek": "2026-W50"
   }
 }
