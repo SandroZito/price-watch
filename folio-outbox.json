@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261208T085905",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n*Extrêmes 52 semaines*\n🟢 *2B78* à son plus haut 52 semaines — 10,60 € (ext. 10,70 €, à +0,9 %)\n\nPortefeuille : +0,4 % (31,07 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-08T03:03:54.085Z",
   "chat_id": "9261328582",
   "meta": {
