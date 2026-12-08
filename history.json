@@ -300,6 +300,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 125.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 125.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 125.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 125.0,
@@ -682,6 +709,33 @@
         },
         {
           "t": "2026-12-08T04:55:02+00:00",
+          "price": 179.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 179.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 179.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
           "price": 179.0,
           "currency": "EUR",
           "availability": "en stock",
@@ -1184,6 +1238,42 @@
             "code XMAS20"
           ],
           "source": "direct-meta"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 56.99,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [
+            "code MIX30",
+            "code XMAS20"
+          ],
+          "source": "direct-meta"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 56.99,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [
+            "code MIX30",
+            "code XMAS20"
+          ],
+          "source": "direct-meta"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 56.99,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [
+            "code MIX30",
+            "code XMAS20"
+          ],
+          "source": "direct-meta"
         }
       ],
       "lowest": 47.3,
@@ -1554,6 +1644,33 @@
         },
         {
           "t": "2026-12-08T04:55:02+00:00",
+          "price": 649.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 649.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 649.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
           "price": 649.0,
           "currency": "EUR",
           "availability": "en stock",
@@ -1948,6 +2065,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 1875.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 1875.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 1875.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 880.05,
@@ -2330,6 +2474,33 @@
         },
         {
           "t": "2026-12-08T04:55:02+00:00",
+          "price": 399.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 399.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 399.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
           "price": 399.0,
           "currency": "EUR",
           "availability": "inconnue",
@@ -2724,6 +2895,33 @@
           "stock": "rupture",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 169.99,
+          "currency": "EUR",
+          "availability": "rupture",
+          "stock": "rupture",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 169.99,
+          "currency": "EUR",
+          "availability": "rupture",
+          "stock": "rupture",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 169.99,
+          "currency": "EUR",
+          "availability": "rupture",
+          "stock": "rupture",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 169.99,
@@ -3106,6 +3304,33 @@
         },
         {
           "t": "2026-12-08T04:55:02+00:00",
+          "price": 449.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 449.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 449.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
           "price": 449.0,
           "currency": "EUR",
           "availability": "inconnue",
@@ -3500,6 +3725,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "shopify"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 327.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 327.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 327.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
         }
       ],
       "lowest": 261.95,
@@ -3882,6 +4134,33 @@
         },
         {
           "t": "2026-12-08T04:55:02+00:00",
+          "price": 909.8,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 909.8,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 909.8,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
           "price": 909.8,
           "currency": "EUR",
           "availability": "en stock",
@@ -4276,6 +4555,33 @@
           "stock": "inconnue",
           "promo": [],
           "source": "direct-texte"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 163.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct-texte"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 163.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct-texte"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 163.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct-texte"
         }
       ],
       "lowest": 151.99,
@@ -4634,6 +4940,33 @@
         },
         {
           "t": "2026-12-08T04:55:02+00:00",
+          "price": 154.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 154.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 154.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
           "price": 154.99,
           "currency": "EUR",
           "availability": "inconnue",
@@ -5028,6 +5361,33 @@
           "stock": "précommande",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 40.95,
+          "currency": "EUR",
+          "availability": "précommande",
+          "stock": "précommande",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 40.95,
+          "currency": "EUR",
+          "availability": "précommande",
+          "stock": "précommande",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 40.95,
+          "currency": "EUR",
+          "availability": "précommande",
+          "stock": "précommande",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 40.95,
@@ -5410,6 +5770,33 @@
         },
         {
           "t": "2026-12-08T04:55:02+00:00",
+          "price": 649.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 649.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 649.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
           "price": 649.95,
           "currency": "EUR",
           "availability": "en stock",
@@ -5804,6 +6191,33 @@
           "stock": "précommande",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 829.95,
+          "currency": "EUR",
+          "availability": "précommande",
+          "stock": "précommande",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 829.95,
+          "currency": "EUR",
+          "availability": "précommande",
+          "stock": "précommande",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 829.95,
+          "currency": "EUR",
+          "availability": "précommande",
+          "stock": "précommande",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 829.95,
@@ -6192,6 +6606,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 279.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 279.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 279.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 279.0,
@@ -6518,6 +6959,33 @@
         },
         {
           "t": "2026-12-08T04:55:02+00:00",
+          "price": 749.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 749.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 749.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
           "price": 749.99,
           "currency": "EUR",
           "availability": "inconnue",
@@ -6880,6 +7348,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": 699.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": 699.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": 699.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 699.0,
@@ -7128,6 +7623,21 @@
           "t": "2026-12-08T04:55:02+00:00",
           "price": null,
           "error": "ValueError: aucun prix trouvé (JSON-LD, meta et texte)"
+        },
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "ValueError: aucun prix trouvé (JSON-LD, meta et texte)"
+        },
+        {
+          "t": "2026-12-08T16:51:59+00:00",
+          "price": null,
+          "error": "ValueError: aucun prix trouvé (JSON-LD, meta et texte)"
+        },
+        {
+          "t": "2026-12-08T17:12:29+00:00",
+          "price": null,
+          "error": "ValueError: aucun prix trouvé (JSON-LD, meta et texte)"
         }
       ],
       "lowest": 399.0,
@@ -7171,11 +7681,17 @@
     "zara-tapis-jute": {
       "name": "Zara — Tapis jute imprimé",
       "url": "https://www.zara.com/be/fr/tapis-jute-imprime-p42352029.html?v1=545422892",
-      "points": [],
+      "points": [
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "RuntimeError: "
+        }
+      ],
       "lowest": 329.0,
       "lowest_at": "2026-11-24T21:08:00+00:00",
       "highest": 329.0,
-      "last_auto_at": "2026-11-30T15:32:50+00:00",
+      "last_auto_at": "2026-12-08T16:31:18+00:00",
       "daily": [
         {
           "d": "2026-11-24",
@@ -7190,11 +7706,17 @@
     "zara-plateau-bois": {
       "name": "Zara — Plateau rectangulaire en bois",
       "url": "https://www.zara.com/be/fr/plateau-rectangulaire-en-bois-p42279040.html?v1=548891027",
-      "points": [],
+      "points": [
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "RuntimeError: "
+        }
+      ],
       "lowest": 19.99,
       "lowest_at": "2026-11-24T21:08:00+00:00",
       "highest": 19.99,
-      "last_auto_at": "2026-11-30T15:32:50+00:00",
+      "last_auto_at": "2026-12-08T16:31:18+00:00",
       "daily": [
         {
           "d": "2026-11-24",
@@ -7209,11 +7731,17 @@
     "zara-pimente": {
       "name": "Zara — Pimente céramique (lot de 2)",
       "url": "https://www.zara.com/be/fr/pimente-ceramique--lot-de-2--p40302043.html?v1=549615050",
-      "points": [],
+      "points": [
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "RuntimeError: "
+        }
+      ],
       "lowest": 12.99,
       "lowest_at": "2026-11-24T21:08:00+00:00",
       "highest": 12.99,
-      "last_auto_at": "2026-11-30T15:32:50+00:00",
+      "last_auto_at": "2026-12-08T16:31:18+00:00",
       "daily": [
         {
           "d": "2026-11-24",
@@ -7228,11 +7756,17 @@
     "zara-pincettes": {
       "name": "Zara — Lot de 4 pincettes à nappe citron",
       "url": "https://www.zara.com/be/fr/lot-de-4-pincettes-a-nappe-citron-p42267042.html?v1=545422194",
-      "points": [],
+      "points": [
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "RuntimeError: "
+        }
+      ],
       "lowest": 17.99,
       "lowest_at": "2026-11-24T21:08:00+00:00",
       "highest": 17.99,
-      "last_auto_at": "2026-11-30T15:32:50+00:00",
+      "last_auto_at": "2026-12-08T16:31:18+00:00",
       "daily": [
         {
           "d": "2026-11-24",
@@ -7247,11 +7781,17 @@
     "zara-panneau-cadre": {
       "name": "Zara — Panneau magnétique cadre en bois",
       "url": "https://www.zara.com/be/fr/panneau-magnetique-cadre-en-bois-p40247043.html?v1=545401441",
-      "points": [],
+      "points": [
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "RuntimeError: "
+        }
+      ],
       "lowest": 49.99,
       "lowest_at": "2026-11-24T21:08:00+00:00",
       "highest": 49.99,
-      "last_auto_at": "2026-11-30T15:32:50+00:00",
+      "last_auto_at": "2026-12-08T16:31:18+00:00",
       "daily": [
         {
           "d": "2026-11-24",
@@ -7266,11 +7806,17 @@
     "zara-panneau-lin": {
       "name": "Zara — Panneau magnétique lin",
       "url": "https://www.zara.com/be/fr/panneau-magnetique-lin-p44338043.html?v1=545453558",
-      "points": [],
+      "points": [
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "RuntimeError: "
+        }
+      ],
       "lowest": 189.0,
       "lowest_at": "2026-11-24T21:08:00+00:00",
       "highest": 189.0,
-      "last_auto_at": "2026-11-30T15:32:50+00:00",
+      "last_auto_at": "2026-12-08T16:31:18+00:00",
       "daily": [
         {
           "d": "2026-11-24",
@@ -7285,11 +7831,17 @@
     "zara-panneau-laque": {
       "name": "Zara — Panneau magnétique laqué",
       "url": "https://www.zara.com/be/fr/panneau-magnetique-laque-p44348043.html?v1=545453561",
-      "points": [],
+      "points": [
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "RuntimeError: "
+        }
+      ],
       "lowest": 69.99,
       "lowest_at": "2026-11-24T21:08:00+00:00",
       "highest": 69.99,
-      "last_auto_at": "2026-11-30T15:32:50+00:00",
+      "last_auto_at": "2026-12-08T16:31:18+00:00",
       "daily": [
         {
           "d": "2026-11-24",
@@ -7304,11 +7856,17 @@
     "zara-cadre-photo": {
       "name": "Zara — Cadre photo bois",
       "url": "https://www.zara.com/be/fr/cadre-photo-bois-p46343045.html?v1=545436715",
-      "points": [],
+      "points": [
+        {
+          "t": "2026-12-08T16:31:18+00:00",
+          "price": null,
+          "error": "RuntimeError: "
+        }
+      ],
       "lowest": 17.99,
       "lowest_at": "2026-11-24T21:08:00+00:00",
       "highest": 17.99,
-      "last_auto_at": "2026-11-30T15:32:50+00:00",
+      "last_auto_at": "2026-12-08T16:31:18+00:00",
       "daily": [
         {
           "d": "2026-11-24",
@@ -7446,7 +8004,7 @@
       ]
     }
   },
-  "last_digest": "2026-12-07",
+  "last_digest": "2026-12-08",
   "_tg_diag": {
     "chat_count": 0,
     "chats": [],
