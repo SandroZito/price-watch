@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261210T183739",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *NVDA* -5,1 % sur 24 h (≥ 5 %)\n   -2,84 € · NVIDIA\n\n*Extrêmes 52 semaines*\n🔴 *FIG* à son plus bas 52 semaines — 14,56 € (ext. 14,47 €, à +0,6 %)\n\nPortefeuille : -1,5 % (-117,60 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-10T16:13:06.281Z",
   "chat_id": "9261328582",
   "meta": {
