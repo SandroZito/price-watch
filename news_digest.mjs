@@ -30,10 +30,11 @@ export function parseRss(xml) {
 
 export function formatDigest(items) {
   if (!items?.length) return "";
-  const out = ["📰 *Folio — actualité Belgique / économie*", ""];
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const out = ["📰 <b>Folio — actualité Belgique / économie</b>", ""];
   for (const item of items) {
-    out.push(`• ${item.title} — ${item.source}`);
-    if (item.link) out.push(`  ${item.link}`);
+    out.push(`• <b>${esc(item.title)}</b> — ${esc(item.source)}`);
+    if (item.link) out.push(`  ${esc(item.link)}`);
   }
   out.push("", "⚠️ Contenu agrégé automatiquement, pas un conseil en investissement.");
   return out.join("\n");

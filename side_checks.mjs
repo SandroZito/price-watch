@@ -24,9 +24,10 @@ export function shouldWatchdog(meta = {}, now = Date.now()) {
 }
 
 export function formatWatchdog(ageHours, at) {
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   return (
-    "⚠️ *Folio — Veille portefeuille en pause*\n\n" +
-    `Aucun signe du Mac depuis ${Math.round(ageHours)} h (dernier relevé : ${at}).\n` +
+    "⚠️ <b>Folio — Veille portefeuille en pause</b>\n\n" +
+    `Aucun signe du Mac depuis <b>${Math.round(ageHours)} h</b> (dernier relevé : ${esc(at)}).\n` +
     "Les alertes 5 % / 10 % ne partent pas tant que l'app Folio est arrêtée."
   );
 }

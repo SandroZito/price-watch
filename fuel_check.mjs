@@ -39,12 +39,13 @@ export function formatFuelMessage(changes) {
     maximumFractionDigits: 4,
   });
   const eur = (v) => `${nf.format(v)} €`;
-  const out = ["⛽ *Folio — carburants en Belgique*", ""];
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const out = ["⛽ <b>Folio — carburants en Belgique</b>", ""];
   for (const c of changes) {
     const up = c.price > c.old;
+    out.push(`${up ? "📈" : "📉"} <b>${esc(c.label)}</b> — <b>${eur(c.price)}/L</b>`);
     out.push(
-      `${up ? "📈" : "📉"} *${c.label}* : ${eur(c.price)}/L` +
-        ` (${up ? "hausse" : "baisse"} depuis ${eur(c.old)}/L, applicable le ${c.date || "—"})`,
+      `   ${up ? "Hausse" : "Baisse"} depuis ${eur(c.old)}/L · applicable le ${esc(c.date || "—")}`,
     );
   }
   out.push("", "Prix maximums officiels (Energia / SPF Économie).");

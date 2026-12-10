@@ -46,7 +46,12 @@ async function sendChunk(text, token, chat) {
   let lastError;
   for (let attempt = 1; attempt <= MAX_TRIES; attempt++) {
     try {
-      await api(token, "sendMessage", { chat_id: chat, text, disable_web_page_preview: true });
+      await api(token, "sendMessage", {
+        chat_id: chat,
+        text,
+        parse_mode: "HTML",
+        disable_web_page_preview: true,
+      });
       return;
     } catch (e) {
       lastError = e;
@@ -60,13 +65,34 @@ async function sendChunk(text, token, chat) {
   throw lastError;
 }
 
+// Découpe sur les retours à la ligne pour ne pas couper une balise HTML en plein milieu.
+function chunks(text) {
+  const out = [];
+  let cur = "";
+  for (const line of text.split("\n")) {
+    const next = cur ? `${cur}\n${line}` : line;
+    if (next.length <= CHUNK) {
+      cur = next;
+      continue;
+    }
+    if (cur) out.push(cur);
+    cur = line;
+    while (cur.length > CHUNK) {
+      out.push(cur.slice(0, CHUNK));
+      cur = cur.slice(CHUNK);
+    }
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
 async function send(text, token, chat) {
   if (DRY) {
     console.log(`[dry] message pour ${chat} :\n${text}`);
     return;
   }
-  for (let i = 0; i < text.length; i += CHUNK) {
-    await sendChunk(text.slice(i, i + CHUNK), token, chat);
+  for (const part of chunks(text)) {
+    await sendChunk(part, token, chat);
   }
 }
 
