@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261210T211343",
+      "kind": "live",
+      "text": "🚨 <b>Folio — alerte en direct</b>\n\n<b>Extrêmes 52 semaines</b>\n🔴 <b>CRDO</b> à son plus bas 52 semaines — <b>79,95 €</b> (ext. 79,67 €, à +0,3 %)\n\nPortefeuille : <b>-1,6 %</b> (-121,77 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-10T18:43:52.928Z",
   "chat_id": "9261328582",
   "meta": {
