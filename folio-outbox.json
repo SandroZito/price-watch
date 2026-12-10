@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261210T144539",
+      "kind": "live",
+      "text": "🚨 *Folio — alerte en direct*\n\n🔴 📉 *FIG* -5,4 % sur 24 h (≥ 5 %)\n   -0,82 € · Figma\n\nPortefeuille : -0,7 % (-53,81 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-10T09:48:37.845Z",
   "chat_id": "9261328582",
   "meta": {
