@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261211T081835",
-      "kind": "live",
-      "text": "🚨 <b>Folio — alerte en direct</b>\n\n<b>Extrêmes 52 semaines</b>\n🔴 <b>MC</b> à son plus bas 52 semaines — <b>378,00 €</b> (ext. 375,65 €, à +0,6 %)\n\nPortefeuille : <b>-1,5 %</b> (-116,90 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-10T23:03:01.410Z",
+  "messages": [],
+  "last_run": "2026-12-11T08:18:52.688Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-10T21:48:55.061Z",
@@ -20,7 +14,7 @@
         "date": "2026-12-08"
       }
     },
-    "fuelCheckedAt": "2026-12-10T22:43:48.883Z",
+    "fuelCheckedAt": "2026-12-11T08:18:51.902Z",
     "newsWeek": "2026-W50"
   }
 }
