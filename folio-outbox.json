@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261211T082223",
-      "kind": "live",
-      "text": "🚨 <b>Folio — alerte en direct</b>\n\n<b>Extrêmes 52 semaines</b>\n🔴 <b>HMI</b> à son plus bas 52 semaines — <b>1 198,00 €</b> (ext. 1 198,00 €, à +0,0 %)\n\nPortefeuille : <b>-1,6 %</b> (-121,15 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-11T08:18:52.688Z",
+  "messages": [],
+  "last_run": "2026-12-11T08:22:39.076Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-10T21:48:55.061Z",
