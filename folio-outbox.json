@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261211T094923",
-      "kind": "live",
-      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🔴 📉 <b>DBK</b> <b>-5,1 %</b> sur 24 h (≥ 5 %)\n   -10,52 € · Deutsche Bank Aktiengesellschaft\n\nPortefeuille : <b>-1,9 %</b> (-145,90 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-11T08:22:39.076Z",
+  "messages": [],
+  "last_run": "2026-12-11T09:49:43.143Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-10T21:48:55.061Z",
