@@ -177,13 +177,16 @@ async function main() {
   const failed = [];
   const sent = [];
   for (const m of outbox.messages || []) {
+    const text = typeof m === "string" ? m : m?.text;
+    const mid = (m && typeof m === "object" && m.id) || text;
     try {
-      await send(m.text, token, chat);
-      sent.push(m.id);
-      console.log(`Envoyé : ${m.id}`);
+      if (!text) throw new Error("message sans texte");
+      await send(text, token, chat);
+      sent.push(mid);
+      console.log(`Envoyé : ${mid}`);
     } catch (e) {
       failed.push(m);
-      console.log(`Échec ${m.id}: ${e.message}`);
+      console.log(`Échec ${mid}: ${e.message}`);
     }
     await pause(600);
   }
