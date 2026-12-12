@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "daily-2026-12-12",
-      "kind": "daily",
-      "text": "🔔 <b>Folio — mouvements 24 h</b>\nsamedi 12 décembre · <b>1 actif</b> ≥ 5 %\n\n<b>Actions</b> — 1 en alerte ≥ 5 %\n🟢 📈 <b>MBLY</b> <b>+7,3 %</b> · 0,72 €\n   Mobileye\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-12T09:58:36.097Z",
+  "messages": [],
+  "last_run": "2026-12-12T16:43:12.447Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-12T12:16:14.066Z",
@@ -20,7 +14,7 @@
         "date": "2026-12-08"
       }
     },
-    "fuelCheckedAt": "2026-12-12T09:58:34.673Z",
+    "fuelCheckedAt": "2026-12-12T16:43:11.787Z",
     "newsWeek": "2026-W50",
     "watchdogAt": "2026-12-12T09:58:34.673Z"
   }
