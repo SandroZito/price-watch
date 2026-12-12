@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "daily-2026-12-12",
+      "kind": "daily",
+      "text": "🔔 <b>Folio — mouvements 24 h</b>\nsamedi 12 décembre · <b>1 actif</b> ≥ 5 %\n\n<b>Actions</b> — 1 en alerte ≥ 5 %\n🟢 📈 <b>MBLY</b> <b>+7,3 %</b> · 0,72 €\n   Mobileye\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "last_run": "2026-12-12T09:58:36.097Z",
   "chat_id": "9261328582",
   "meta": {
