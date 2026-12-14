@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261214T211259",
-      "kind": "live",
-      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🔴 📉 <b>CRDO</b> <b>-5,1 %</b> sur 24 h (≥ 5 %)\n   -0,88 € · Credo Technology\n\nPortefeuille : <b>-0,4 %</b> (-31,79 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-14T17:34:16.021Z",
+  "messages": [],
+  "last_run": "2026-12-14T21:13:13.404Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-14T18:46:56.238Z",
@@ -20,7 +14,7 @@
         "date": "2026-12-15"
       }
     },
-    "fuelCheckedAt": "2026-12-14T16:51:34.603Z",
+    "fuelCheckedAt": "2026-12-14T21:13:12.887Z",
     "newsWeek": "2026-W51",
     "watchdogAt": "2026-12-12T09:58:34.673Z"
   }
