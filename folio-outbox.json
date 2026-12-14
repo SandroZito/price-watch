@@ -1,12 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "live-20261214T152521",
-      "kind": "live",
-      "text": "🚨 <b>Folio — alerte en direct</b>\n\n<b>Extrêmes 52 semaines</b>\n🔴 <b>FIG</b> à son plus bas 52 semaines — <b>14,31 €</b> (ext. 14,19 €, à +0,9 %)\n\nPortefeuille : <b>+0,2 %</b> (17,13 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-14T15:07:38.601Z",
+  "messages": [],
+  "last_run": "2026-12-14T15:25:38.758Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-14T12:46:37.690Z",
