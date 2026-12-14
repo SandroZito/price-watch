@@ -12,7 +12,7 @@ export function isoWeek(d = new Date()) {
 
 export function shouldFuelCheck(meta = {}, now = Date.now()) {
   const at = meta.fuelCheckedAt && Date.parse(meta.fuelCheckedAt);
-  return !at || !Number.isFinite(at) || now - at >= 6 * HOUR;
+  return !at || !Number.isFinite(at) || now - at >= 3 * HOUR;
 }
 
 export function shouldWatchdog(meta = {}, now = Date.now()) {
