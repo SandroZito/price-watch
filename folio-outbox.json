@@ -1,17 +1,6 @@
 {
-  "messages": [
-    {
-      "id": "daily-2026-12-14",
-      "kind": "daily",
-      "text": "🔔 <b>Folio — mouvements 24 h</b>\nlundi 14 décembre · <b>1 actif</b> ≥ 5 %\n\n<b>Actions</b> — 1 en alerte ≥ 5 %\n🟢 📈 <b>MBLY</b> <b>+7,3 %</b> · 0,72 €\n   Mobileye\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    },
-    {
-      "id": "weekly-2026-12-14",
-      "kind": "weekly",
-      "text": "📊 <b>Folio — récapitulatif hebdomadaire</b>\nSemaine 2026-W51\n\nValeur <b>8 443,32 €</b> · rendement total <b>-506,66 € (-4,3 %)</b>\n\n<b>Où vous en êtes</b>\n• Votre capital investi s'élève à 9 048,82 € et vaut aujourd'hui 8 443,32 €. Ramené à l'ensemble, votre rendement total est de -4,3 % (-506,66 €), dividendes inclus à hauteur de 98,83 €. La plus-value latente pure représente -62,49 €, soit -0,7 % du coût de revient.\n• Votre allocation se décompose ainsi : ETF 57,4 %, actions 18,7 %, crypto 14,1 %, fonds 4,7 %. Votre première ligne, Amundi Core Stoxx Europe 600 -UCITS ETF Acc- Capitalisation (LYP6), pèse 9,2 % du portefeuille, devant DBXD (7,5 %) et AMEM (5,5 %). C'est une concentration que j'aurais tendance à surveiller de près : au-delà de 8-10 % sur un seul titre, un retournement de cette ligne pèse mécaniquement sur l'ensemble.\n\n<b>Ce qui me préoccupe</b>\n• J'observe 14 lignes en perte de plus de 10 %, notamment ETH (-33,3 %), BTC (-39,1 %), SOL (-58,8 %). Ce n'est pas en soi une mauvaise nouvelle — la volatilité fait partie du jeu — mais cela mérite une question simple : avez-vous encore confiance dans la thèse initiale, ou ces positions sont-elles devenues des « laissées-pour-compte » ?\n• Sur trente jours, WM a été votre meilleur contributeur (+5,1 %) tandis que BTC a été le plus pénalisé (-24,5 %). Cette dispersion est normale, mais elle rappelle que votre résultat dépend encore fortement de quelques valeurs.\n\n<b>Ce qui me rassure</b>\n• Vous avez encaissé 98,83 € de dividendes et réalisé -543,00 €. Même si cela paraît modeste, ces flux sont une vraie source de rendement qui ne dépend pas de la hausse des cours — je les considère comme un socle à développer plutôt qu'un détail.\n• Le fait d'avoir 5 enveloppes distinctes est également un atout : cela vous donne de la souplesse pour arbitrer sans tout bouleverser d'un seul coup.\n\n<b>Recommandations</b>\n1. Alléger LYP6 autour de 9,2 %\n2. Créer une poche obligataire (AGGH)\n3. Nettoyer les petites lignes en perte\n4. Simplifier le cœur de portefeuille (VWCE)\n\n⚠️ Contenu généré automatiquement, pas un conseil en investissement."
-    }
-  ],
-  "last_run": "2026-12-14T06:46:50.310Z",
+  "messages": [],
+  "last_run": "2026-12-14T07:04:55.894Z",
   "chat_id": "9261328582",
   "meta": {
     "heartbeatAt": "2026-12-14T06:46:37.341Z",
@@ -26,7 +15,7 @@
       }
     },
     "fuelCheckedAt": "2026-12-14T06:46:49.702Z",
-    "newsWeek": "2026-W50",
+    "newsWeek": "2026-W51",
     "watchdogAt": "2026-12-12T09:58:34.673Z"
   }
 }
