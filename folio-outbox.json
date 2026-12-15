@@ -1,12 +1,20 @@
 {
-  "messages": [
-    {
-      "id": "live-20261215T080614",
-      "kind": "live",
-      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🔴 📉 <b>CRDO</b> <b>-5,3 %</b> sur 24 h (≥ 5 %)\n   -0,91 € · Credo Technology\n\n<b>Extrêmes 52 semaines</b>\n🔴 <b>CRDO</b> à son plus bas 52 semaines — <b>77,83 €</b> (ext. 77,66 €, à +0,2 %)\n🔴 <b>FIG</b> à son plus bas 52 semaines — <b>13,99 €</b> (ext. 13,87 €, à +0,9 %)\n🔴 <b>NVDA</b> à son plus bas 52 semaines — <b>114,95 €</b> (ext. 114,88 €, à +0,1 %)\n\nPortefeuille : <b>-0,5 %</b> (-34,69 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
+  "messages": [],
   "meta": {
-    "heartbeatAt": "2026-12-15T08:06:14.578Z"
-  }
+    "heartbeatAt": "2026-12-15T08:06:14.578Z",
+    "fuel": {
+      "e10": {
+        "price": 1.799,
+        "date": "2026-12-10"
+      },
+      "diesel": {
+        "price": 2.066,
+        "date": "2026-12-15"
+      }
+    },
+    "fuelCheckedAt": "2026-12-15T08:06:27.724Z",
+    "newsWeek": "2026-W51"
+  },
+  "chat_id": "9261328582",
+  "last_run": "2026-12-15T08:06:29.042Z"
 }
