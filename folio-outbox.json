@@ -1,11 +1,5 @@
 {
-  "messages": [
-    {
-      "id": "live-20261215T230122",
-      "kind": "live",
-      "text": "🚨 <b>Folio — alerte en direct</b>\n\n<b>Extrêmes 52 semaines</b>\n🔴 <b>NVDA</b> à son plus bas 52 semaines — <b>111,08 €</b> (ext. 110,98 €, à +0,1 %)\n🔴 <b>MC</b> à son plus bas 52 semaines — <b>370,40 €</b> (ext. 367,40 €, à +0,8 %)\n🔴 <b>HMI</b> à son plus bas 52 semaines — <b>1 200,50 €</b> (ext. 1 190,00 €, à +0,9 %)\n🔴 <b>CRDO</b> à son plus bas 52 semaines — <b>78,55 €</b> (ext. 77,82 €, à +0,9 %)\n\nPortefeuille : <b>-1,1 %</b> (-84,33 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
+  "messages": [],
   "meta": {
     "heartbeatAt": "2026-12-15T20:17:02.138Z",
     "fuel": {
@@ -22,5 +16,5 @@
     "newsWeek": "2026-W51"
   },
   "chat_id": "9261328582",
-  "last_run": "2026-12-15T20:53:14.356Z"
+  "last_run": "2026-12-15T23:01:38.516Z"
 }
