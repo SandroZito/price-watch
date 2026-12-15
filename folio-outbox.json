@@ -1,32 +1,12 @@
 {
-<<<<<<< Updated upstream
-  "messages": [],
-  "last_run": "2026-12-15T06:49:54.215Z",
-=======
   "messages": [
     {
-      "id": "contract-notice30:a72192dc-b166-46ae-8b0d-fad3b9f4c5dd:2026-12-30",
-      "kind": "contract-notice",
-      "text": "💡 Factures : préavis AXA BelgiumConfort auto — BMW X2 (Mini-Omnium) au plus tard le 2026-12-30 (renouvellement 2027-02-28)"
+      "id": "live-20261215T080614",
+      "kind": "live",
+      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🔴 📉 <b>CRDO</b> <b>-5,3 %</b> sur 24 h (≥ 5 %)\n   -0,91 € · Credo Technology\n\n<b>Extrêmes 52 semaines</b>\n🔴 <b>CRDO</b> à son plus bas 52 semaines — <b>77,83 €</b> (ext. 77,66 €, à +0,2 %)\n🔴 <b>FIG</b> à son plus bas 52 semaines — <b>13,99 €</b> (ext. 13,87 €, à +0,9 %)\n🔴 <b>NVDA</b> à son plus bas 52 semaines — <b>114,95 €</b> (ext. 114,88 €, à +0,1 %)\n\nPortefeuille : <b>-0,5 %</b> (-34,69 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
     }
   ],
-  "last_run": "2026-12-15T02:07:39.826Z",
->>>>>>> Stashed changes
-  "chat_id": "9261328582",
   "meta": {
-    "heartbeatAt": "2026-12-15T06:49:34.433Z",
-    "fuel": {
-      "e10": {
-        "price": 1.799,
-        "date": "2026-12-10"
-      },
-      "diesel": {
-        "price": 2.066,
-        "date": "2026-12-15"
-      }
-    },
-    "fuelCheckedAt": "2026-12-15T06:49:53.090Z",
-    "newsWeek": "2026-W51",
-    "watchdogAt": "2026-12-12T09:58:34.673Z"
+    "heartbeatAt": "2026-12-15T08:06:14.578Z"
   }
 }
