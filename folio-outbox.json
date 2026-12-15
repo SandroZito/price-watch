@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261215T144724",
+      "kind": "live",
+      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🟢 📈 <b>ALAB</b> <b>+5,4 %</b> sur 24 h (≥ 5 %)\n   1,63 € · Astera Labs\n\nPortefeuille : <b>-0,7 %</b> (-51,86 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "meta": {
     "heartbeatAt": "2026-12-15T14:06:58.274Z",
     "fuel": {
