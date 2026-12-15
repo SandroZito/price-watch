@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261215T081522",
+      "kind": "live",
+      "text": "🚨 <b>Folio — alerte en direct</b>\n\n<b>Extrêmes 52 semaines</b>\n🔴 <b>MC</b> à son plus bas 52 semaines — <b>379,00 €</b> (ext. 375,65 €, à +0,9 %)\n\nPortefeuille : <b>-0,5 %</b> (-34,26 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "meta": {
     "heartbeatAt": "2026-12-15T08:06:14.578Z",
     "fuel": {
