@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261217T174518",
+      "kind": "live",
+      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🟢 📈 <b>PLTR</b> <b>+5,0 %</b> sur 24 h (≥ 5 %)\n   5,25 € · Palantir\n\nPortefeuille : <b>+2,9 %</b> (228,78 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "meta": {
     "heartbeatAt": "2026-12-17T14:53:56.257Z",
     "fuel": {
