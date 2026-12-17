@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261217T165051",
+      "kind": "live",
+      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🟢 📈 <b>NQSE</b> <b>+5,3 %</b> sur 24 h (≥ 5 %)\n   17,11 € · iShares NASDAQ 100 UCITS ETF\n\nPortefeuille : <b>+2,6 %</b> (207,28 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "meta": {
     "heartbeatAt": "2026-12-17T14:53:56.257Z",
     "fuel": {
