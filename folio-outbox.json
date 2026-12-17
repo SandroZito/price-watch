@@ -1,5 +1,11 @@
 {
-  "messages": [],
+  "messages": [
+    {
+      "id": "live-20261217T054136",
+      "kind": "live",
+      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🟢 📈 <b>AAVE</b> <b>+5,0 %</b> sur 24 h (≥ 5 %)\n   4,00 € · AAVE\n\nPortefeuille : <b>-0,1 %</b> (-6,82 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
+    }
+  ],
   "meta": {
     "heartbeatAt": "2026-12-17T02:38:25.073Z",
     "fuel": {
