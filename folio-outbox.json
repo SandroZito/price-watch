@@ -1,26 +1,20 @@
 {
-  "messages": [
-    {
-      "id": "live-20261217T103200",
-      "kind": "live",
-      "text": "🚨 <b>Folio — alerte en direct</b>\n\n🟢 📈 <b>SOL</b> <b>+5,2 %</b> sur 24 h (≥ 5 %)\n   5,30 € · Solana\n\nPortefeuille : <b>+1,8 %</b> (138,36 €) sur 24 h\n\n⚠️ Alerte automatique de seuil, pas un conseil en investissement."
-    }
-  ],
+  "messages": [],
   "meta": {
     "heartbeatAt": "2026-12-17T08:38:36.827Z",
     "fuel": {
       "e10": {
-        "price": 1.799,
-        "date": "2026-12-10"
+        "price": 1.77,
+        "date": "2026-12-18"
       },
       "diesel": {
         "price": 2.066,
         "date": "2026-12-15"
       }
     },
-    "fuelCheckedAt": "2026-12-17T05:41:50.791Z",
+    "fuelCheckedAt": "2026-12-17T10:32:20.169Z",
     "newsWeek": "2026-W51"
   },
   "chat_id": "9261328582",
-  "last_run": "2026-12-17T08:36:21.118Z"
+  "last_run": "2026-12-17T10:32:20.812Z"
 }
