@@ -327,6 +327,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 125.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 125.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 125.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 125.0,
@@ -816,6 +843,33 @@
         },
         {
           "t": "2026-12-19T01:51:11+00:00",
+          "price": 179.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 179.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 179.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
           "price": 179.0,
           "currency": "EUR",
           "availability": "en stock",
@@ -1407,6 +1461,39 @@
             "code MIX30"
           ],
           "source": "direct-meta"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 56.99,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [
+            "code MIX30"
+          ],
+          "source": "direct-meta"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 56.99,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [
+            "code MIX30"
+          ],
+          "source": "direct-meta"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 56.99,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [
+            "code MIX30"
+          ],
+          "source": "direct-meta"
         }
       ],
       "lowest": 47.3,
@@ -1896,6 +1983,33 @@
         },
         {
           "t": "2026-12-19T01:51:11+00:00",
+          "price": 649.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 649.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 649.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
           "price": 649.0,
           "currency": "EUR",
           "availability": "en stock",
@@ -2397,6 +2511,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 1875.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 1875.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 1875.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 880.05,
@@ -2886,6 +3027,33 @@
         },
         {
           "t": "2026-12-19T01:51:11+00:00",
+          "price": 399.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 399.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 399.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
           "price": 399.0,
           "currency": "EUR",
           "availability": "inconnue",
@@ -3387,6 +3555,33 @@
           "stock": "rupture",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 169.99,
+          "currency": "EUR",
+          "availability": "rupture",
+          "stock": "rupture",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 169.99,
+          "currency": "EUR",
+          "availability": "rupture",
+          "stock": "rupture",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 169.99,
+          "currency": "EUR",
+          "availability": "rupture",
+          "stock": "rupture",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 169.99,
@@ -3876,6 +4071,33 @@
         },
         {
           "t": "2026-12-19T01:51:11+00:00",
+          "price": 449.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 449.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 449.0,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
           "price": 449.0,
           "currency": "EUR",
           "availability": "inconnue",
@@ -4377,6 +4599,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "shopify"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 327.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 327.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 327.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "shopify"
         }
       ],
       "lowest": 261.95,
@@ -4866,6 +5115,33 @@
         },
         {
           "t": "2026-12-19T01:51:11+00:00",
+          "price": 861.6,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 861.6,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 861.6,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
           "price": 861.6,
           "currency": "EUR",
           "availability": "en stock",
@@ -5367,6 +5643,33 @@
           "stock": "inconnue",
           "promo": [],
           "source": "direct-texte"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 163.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct-texte"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 163.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct-texte"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 163.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "direct-texte"
         }
       ],
       "lowest": 151.99,
@@ -5862,6 +6165,33 @@
           "stock": "inconnue",
           "promo": [],
           "source": "texte"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 154.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 154.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 154.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
         }
       ],
       "lowest": 118.99,
@@ -6349,6 +6679,33 @@
         },
         {
           "t": "2026-12-19T01:51:11+00:00",
+          "price": 40.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 40.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 40.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
           "price": 40.95,
           "currency": "EUR",
           "availability": "en stock",
@@ -6856,6 +7213,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 649.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 649.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 649.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 649.95,
@@ -7345,6 +7729,33 @@
         },
         {
           "t": "2026-12-19T01:51:11+00:00",
+          "price": 829.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 829.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 829.95,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
           "price": 829.95,
           "currency": "EUR",
           "availability": "en stock",
@@ -7846,6 +8257,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 279.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 279.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 279.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 279.0,
@@ -8309,6 +8747,33 @@
           "stock": "inconnue",
           "promo": [],
           "source": "texte"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 749.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 749.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 749.99,
+          "currency": "EUR",
+          "availability": "inconnue",
+          "stock": "inconnue",
+          "promo": [],
+          "source": "texte"
         }
       ],
       "lowest": 596.7,
@@ -8764,6 +9229,33 @@
           "stock": "en stock",
           "promo": [],
           "source": "direct"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": 699.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": 699.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
+          "price": 699.0,
+          "currency": "EUR",
+          "availability": "en stock",
+          "stock": "en stock",
+          "promo": [],
+          "source": "direct"
         }
       ],
       "lowest": 699.0,
@@ -9081,6 +9573,21 @@
         },
         {
           "t": "2026-12-19T01:51:11+00:00",
+          "price": null,
+          "error": "ValueError: aucun prix trouvé (JSON-LD, meta et texte)"
+        },
+        {
+          "t": "2026-12-19T07:43:50+00:00",
+          "price": null,
+          "error": "ValueError: aucun prix trouvé (JSON-LD, meta et texte)"
+        },
+        {
+          "t": "2026-12-19T08:04:14+00:00",
+          "price": null,
+          "error": "ValueError: aucun prix trouvé (JSON-LD, meta et texte)"
+        },
+        {
+          "t": "2026-12-19T08:25:05+00:00",
           "price": null,
           "error": "ValueError: aucun prix trouvé (JSON-LD, meta et texte)"
         }
@@ -9465,7 +9972,7 @@
       ]
     }
   },
-  "last_digest": "2026-12-18",
+  "last_digest": "2026-12-19",
   "_tg_diag": {
     "chat_count": 0,
     "chats": [],
